@@ -1,0 +1,7 @@
+FILE_NOT_FOUND = "file_not_found"
+NOT_A_FILE = "not_a_file"
+EMPTY_FILE = "empty_file"
+FILE_TOO_LARGE = "file_too_large"
+INSPECTION_FAILED = "inspection_failed"
+UNREADABLE_FILE = "unreadable_file"
+UNSUPPORTED_FILE_TYPE = "unsupported_file_type"

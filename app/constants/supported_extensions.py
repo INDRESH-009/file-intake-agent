@@ -1,0 +1,28 @@
+FILE_FAMILY_BY_EXTENSION = {
+    ".pdf": "pdf",
+    ".xlsx": "excel",
+    ".xls": "excel",
+    ".xlsm": "excel",
+    ".csv": "csv",
+    ".tsv": "csv",
+    ".docx": "word",
+    ".doc": "word",
+    ".docm": "word",
+    ".pptx": "powerpoint",
+    ".pptm": "powerpoint",
+    ".ppt": "powerpoint",
+    ".png": "image",
+    ".jpg": "image",
+    ".jpeg": "image",
+    ".webp": "image",
+    ".tiff": "image",
+    ".tif": "image",
+    ".bmp": "image",
+    ".txt": "text",
+    ".log": "text",
+    ".mp4": "video",
+    ".mov": "video",
+    ".m4v": "video",
+}
+
+SUPPORTED_EXTENSIONS = set(FILE_FAMILY_BY_EXTENSION)
